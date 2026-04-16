@@ -1,6 +1,6 @@
 <img src="linkedin.png" alt="Banner de Enuhar" width="100%" />
 
-# ¡Hola! Soy Enuhar 👋
+# ¡Hola! Soy Enuhar 
 
 Soy un estudiante de Ingeniería en Sistemas Computacionales (8vo semestre) apasionado por el desarrollo de software, la ciberseguridad y los datos. 
 Disfruto trabajar en entornos Linux y construir herramientas que resuelvan problemas reales.
@@ -14,7 +14,7 @@ Disfruto trabajar en entornos Linux y construir herramientas que resuelvan probl
   </a>
 </p>
 
-### 🛠️ Tecnologías y Herramientas
+### Tecnologías y Herramientas
 
 ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![SQL](https://img.shields.io/badge/sql-%2307405e.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=for-the-badge&logo=fedora&logoColor=white)
 
